@@ -20,7 +20,7 @@ Neu in 3.0: Wunsch-Regeln für eine faire Reihenfolge, Gratis-Wünsche für Unte
 - [Voraussetzungen](#voraussetzungen)
 - [Installation](#installation)
 - [Einrichtung](#einrichtung)
-  - [1. Pear Desktop verbinden](#1-pear-desktop-verbinden)
+  - [1. Lyra verbinden](#1-lyra-verbinden)
   - [2. Mit Twitch verbinden](#2-mit-twitch-verbinden)
   - [3. Befehle & Berechtigungen](#3-befehle--berechtigungen)
   - [4. Kanalpunkte-Belohnungen](#4-kanalpunkte-belohnungen)
@@ -83,7 +83,7 @@ Neu in 3.0: Wunsch-Regeln für eine faire Reihenfolge, Gratis-Wünsche für Unte
 **Oberfläche** *(neu in 3.0)*
 - Dashboard als Startseite: was läuft und wer es gewünscht hat, Pause und Überspringen, Stand aller Verbindungen, Wünsche mit einem Schalter auf und zu
 - Fünf Farbvorlagen (unter **Allgemein**): Türkis, Koralle, Bernstein, Violett wie in 2.x, Hell
-- Einrichtung in drei Schritten beim ersten Start (Pear Desktop, Twitch, Overlay), jederzeit wieder über das Dashboard
+- Einrichtung in drei Schritten beim ersten Start (Lyra, Twitch, Overlay), jederzeit wieder über das Dashboard
 
 **Sonstiges**
 - Deutsch und Englisch – App, Chat-Antworten, Overlay und Overlay-Einstellung (Sprache unter **Allgemein**); selbst geschriebene Antworttexte bleiben, wie sie sind
@@ -98,7 +98,7 @@ Neu in 3.0: Wunsch-Regeln für eine faire Reihenfolge, Gratis-Wünsche für Unte
 | Voraussetzung | Hinweis |
 |---|---|
 | **Windows 10/11 (x64)** | Der Bot ist eine WPF-Desktop-App |
-| **[Pear Desktop](https://github.com/pear-devs/pear-desktop)** | YouTube-Music-Desktop-Client mit lokaler API – darüber steuert der Bot die Wiedergabe |
+| **[Lyra](https://github.com/vnmvalentin/lyra)** | YouTube-Music-Desktop-Client mit lokaler API – darüber steuert der Bot die Wiedergabe. [Pear Desktop](https://github.com/pear-devs/pear-desktop), auf dem Lyra aufbaut, geht genauso |
 | **Ein Twitch-Account** | Für den Bot selbst – kann dein Hauptaccount oder ein separater Bot-Account sein |
 | **OBS Studio** *(optional)* | Nur nötig, wenn du das Song-Overlay im Stream zeigen willst |
 
@@ -114,12 +114,12 @@ Neu in 3.0: Wunsch-Regeln für eine faire Reihenfolge, Gratis-Wünsche für Unte
 
 ## Einrichtung
 
-Beim ersten Start führt dich die App in drei Schritten durch Pear Desktop, Twitch und das Overlay (später wieder: **Dashboard → Einrichtung öffnen**). Die Schritte im Einzelnen:
+Beim ersten Start führt dich die App in drei Schritten durch Lyra, Twitch und das Overlay (später wieder: **Dashboard → Einrichtung öffnen**). Die Schritte im Einzelnen:
 
-### 1. Pear Desktop verbinden
+### 1. Lyra verbinden
 
-1. [Pear Desktop](https://github.com/pear-devs/pear-desktop) installieren, öffnen und einen Song abspielen.
-2. In Pear Desktop: **Einstellungen → Erweiterungen → API-Server → aktivieren**.
+1. [Lyra](https://github.com/vnmvalentin/lyra) installieren, öffnen und einen Song abspielen.
+2. In Lyra: **Erweiterungen → API-Server → aktivieren**.
 3. Autorisierungs-Methode auf **„Keine Autorisierung"** stellen.
 4. Im Bot unter **YouTube Music** den Port eintragen (Standard: `26538`) – passt in der Regel ohne Änderung.
 
@@ -163,7 +163,7 @@ Unter **Chat-Antworten** lassen sich alle Chat-Antworten frei anpassen (Platzhal
 
 ### 6. Dual-PC-Setup (optional)
 
-Läuft die Musik (Pear Desktop) auf einem **anderen** PC als der Bot (z. B. separater Stream-PC), unter **Zwei PCs** die lokale Netzwerk-IP des Musik-PCs eintragen. Bei einem Single-PC-Setup bleibt hier `127.0.0.1` stehen.
+Läuft die Musik (Lyra) auf einem **anderen** PC als der Bot (z. B. separater Stream-PC), unter **Zwei PCs** die lokale Netzwerk-IP des Musik-PCs eintragen. Bei einem Single-PC-Setup bleibt hier `127.0.0.1` stehen.
 
 ### 7. Wunsch-Regeln & Gratis-Wünsche
 
@@ -216,4 +216,4 @@ Ein vollständiges Changelog aller Versionen findest du direkt in der App unter 
 
 ## English
 
-YTM Twitch Bot takes song requests from Twitch chat (`!sr`) and channel points, finds them on YouTube Music and queues them in [Pear Desktop](https://github.com/pear-devs/pear-desktop) – with request rules (limits per person, wait time, take turns, priority for subs and VIPs), free requests for supporters, five OBS overlay styles and an optional channel page at `vnmvalentin.de/songs/<channel>` where viewers request with their Twitch login and your mods get a remote control. App, chat replies and overlay are available in English: **General → Language**. Download from the [Releases](https://github.com/vnmvalentin/YTM_Twitch_Bot/releases), no installation needed (Windows 10/11 x64).
+YTM Twitch Bot takes song requests from Twitch chat (`!sr`) and channel points, finds them on YouTube Music and queues them in [Lyra](https://github.com/vnmvalentin/lyra) – with request rules (limits per person, wait time, take turns, priority for subs and VIPs), free requests for supporters, five OBS overlay styles and an optional channel page at `vnmvalentin.de/songs/<channel>` where viewers request with their Twitch login and your mods get a remote control. App, chat replies and overlay are available in English: **General → Language**. Download from the [Releases](https://github.com/vnmvalentin/YTM_Twitch_Bot/releases), no installation needed (Windows 10/11 x64).
